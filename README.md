@@ -8,7 +8,7 @@ Sur le pied à coulisse : Le projet que l’on a développé avec Christian un a
 
 Doc. utile pour le développement en Python du module reception NRF 24 sur le PI 5.
 
-* Des notes rapides sous la forme d'un [tutorial](docs\notes_tuto_NRF_24_en_python.md)
+* Des notes rapides sous la forme d'un [tutorial](docs/notes_tuto_NRF_24_en_python.md)
 * [datasheet du module](docs/nRF24L01_datasheet_v2.pdf)
 * [doc gotronic](docs/doc_gotronic_vma322_a4v02.pdf) avec des exemples de code
 * https://pypi.org/project/nrf24/

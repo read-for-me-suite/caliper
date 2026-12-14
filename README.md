@@ -2,7 +2,9 @@
 
 ## Introduction
 
-Sur le pied à coulisse : Le projet que l’on a développé avec Christian un autre membre de MHK. Il correspond à la configuration disponible actuellement dans le pied à coulisse que je vous ai laissé. Il a été modifié avec une carte ATTINY sur laquelle tourne le code qui émet les données. On a ajouté une carte radio « NRF24 ». cette carte permet d’émettre des données sur une liaison sans fil de façon très simple sans avoir à apparier l’émetteur etl e recepteur d’où ce choix.
+Sur le pied à coulisse : Le projet que l’on a développé avec Christian un autre membre de MHK. Il correspond à la configuration disponible actuellement dans le pied à coulisse que l'on publie. 
+Il a été modifié avec une carte ATTINY sur laquelle tourne le code qui émet les données. 
+On a ajouté une carte radio « NRF24 ». cette carte permet d’émettre des données sur une liaison sans fil de façon très simple sans avoir à apparier l’émetteur etl e recepteur d’où ce choix.
 
 ## Docs sur le module radio NRF24
 
